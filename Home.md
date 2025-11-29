@@ -22,7 +22,7 @@ GreenLuma is able to track achievements and store them in the registry. Afaik, t
 
 (Check DLC section)
   
-## **Config VDF Writing**
+## **5. Config VDF Writing**
 Decryption keys from each depot get added to config.vdf
   
 ## **6. Lua Backup**
