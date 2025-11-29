@@ -14,7 +14,7 @@ The main functionality of SMD. It goes through 8 steps.
 ## **2. GreenLuma Achievement Toggle via Registry**
 > "Would you like Greenluma (normal mode) to track achievements?"
   
-GreenLuma is able to track achievements and store them in the registry. Afaik, they can only be viewed by using external apps like Achievement Watcher (You have to use darktakayanagi's fork for GL2025 support).
+GreenLuma is able to track achievements and store them in the registry. Afaik, they can only be viewed by using external apps like Achievement Watcher (You have to use darktakayanagi's fork for GL2025 support). If you want to only run this part, there's always the original method via `GreenLumaSettings_2025.exe`
 
 ## **3. Adding AppList IDs**
 IDs from the .lua file get added to the AppList folder
