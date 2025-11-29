@@ -1,3 +1,4 @@
+# Basic Functionality
 
 You might find it difficult to navigate the menu options, so here's what each one does.
 
