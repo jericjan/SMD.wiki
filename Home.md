@@ -21,7 +21,7 @@ IDs from the .lua file get added to the AppList folder
 
 ## **4. DLC Check**
 
-(Check DLC section)
+(Check [[DLC|Home#check-dlc-status-of-a-game]] section)
   
 ## **5. Config VDF Writing**
 Decryption keys from each depot get added to config.vdf
