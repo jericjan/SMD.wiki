@@ -2,7 +2,7 @@
 
 You might find it difficult to navigate the menu options, so here's what each one does.
 
-# Manage .lua files
+# Process a .lua file
 
 The main functionality of SMD. It goes through 8 steps.
 
@@ -35,7 +35,10 @@ Decryption keys from each depot get added to config.vdf
 Creates/overwrites .acf file for the game. These files basically track the state of a game. You usually don't need to overwrite but it's there just in case.
 
 ## **8. Manifest Downloading and Decryption**
-The manifest is downloaded, decryption using the decryption key, then moved to the depotcache folder.
+The manifest is downloaded, decrypted using the decryption key, and then moved to the depotcache folder.
+
+# Process a .lua file (Manifest downloads only)
+Basically like the first one, but it only does the .lua file input and backup, and manifest downloads. This also has an extra prompt that asks if you'd like to move these manifest files to a different folder or not. This option does now show up by default. You'll have to enable Advanced Mode in settings. 
 
 # Check DLC status of a game
 
@@ -73,6 +76,9 @@ You can view and delete IDs that have been added to the AppList folder here.
 # Check for updates
 
 You can update SMD using this. It's a bit funky though.
+
+# Install/Uninstall Context Menu
+You can immediately access SMD through right-clicking a .lua/.zip file. This just launches SMD immediately into the `Process a .lua file` section, along with the file you right-clicked.
 
 # Settings
 You can change settings set by SMD here. They usually get set automatically as you use SMD.
