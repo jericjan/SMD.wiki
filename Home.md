@@ -34,8 +34,8 @@ Decryption keys from each depot get added to config.vdf
 
 Creates/overwrites .acf file for the game. These files basically track the state of a game. You usually don't need to overwrite but it's there just in case.
 
-## **8. Manifest Downloading and Decryption**
-The manifest is downloaded, decrypted using the decryption key, and then moved to the depotcache folder.
+## **8. Manifest Downloading**
+The manifest is downloaded, and then moved to the depotcache folder. It used to also decrypt but that's been moved to the `(Manifest downloads only)` mode, since it's unnecessary. 
 
 # Process a .lua file (Manifest downloads only)
 Basically like the first one, but it only does the .lua file input and backup, and manifest downloads. This also has an extra prompt that asks if you'd like to move these manifest files to a different folder or not. This option does now show up by default. You'll have to enable Advanced Mode in settings. 
