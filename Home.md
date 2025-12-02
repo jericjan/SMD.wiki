@@ -38,7 +38,7 @@ Creates/overwrites .acf file for the game. These files basically track the state
 The manifest is downloaded, and then moved to the depotcache folder. It used to also decrypt but that's been moved to the `(Manifest downloads only)` mode, since it's unnecessary. 
 
 # Process a .lua file (Manifest downloads only)
-Basically like the first one, but it only does the .lua file input and backup, and manifest downloads. This also has an extra prompt that asks if you'd like to move these manifest files to a different folder or not. This option does now show up by default. You'll have to enable Advanced Mode in settings. 
+Basically like the first one, but it only does the .lua file input and backup, and manifest downloads. This also has an extra prompt that asks if you'd like to move these manifest files to a different folder or not. This option does not show up by default. You'll have to enable Advanced Mode in settings. 
 
 # Check DLC status of a game
 
