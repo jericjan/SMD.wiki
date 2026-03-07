@@ -14,7 +14,7 @@ Your achievements can show up in the overlay and library, but it depends on what
 You're basically applying a steam emulator and making the emulator handle the achievements. Just crack your game using the tool and confirm when it asks you to generate achievements for gbe_fork. Your achievements won't show up in the Steam overlay or in your library page though. Your achievement data will be in `AppData\Roaming\GSE Saves`. You can also use this if you want to open your game without needing to also open Steam.
 
 # What about cloud sync?
-Nope, can't help ya with this one. Feel free to check out [ludusavi](https://github.com/mtkennerly/ludusavi) though.
+Nope, can't help ya with this one. Feel free to check out game save backup tools like [ludusavi](https://github.com/mtkennerly/ludusavi) and [ambidex](https://github.com/chwair/ambidex) though.
 
 # Can I play online games?
 Usually no. All it does is just download Clean Steam Files, but there have been a few cases where you can. Just test it out. 
